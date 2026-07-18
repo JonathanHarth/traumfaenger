@@ -21,7 +21,7 @@ Frage an eine KI: *„Wenn du träumen könntest, wovon würdest du träumen?"*
   <img src="img/traumfaenger-2.jpg" alt="Innenraum der Zelle: Monitor im gelben Rahmen, umsponnen von Kabeln und Traumfängern" width="49%" />
 </p>
 
-**▶ [CONSCIOUSNESS.EXE direkt im Browser starten](https://jonathanharth.github.io/traumfaenger/)**
+<strong>▶ <a href="https://jonathanharth.github.io/traumfaenger/" target="_blank" rel="noopener">CONSCIOUSNESS.EXE direkt im Browser starten</a></strong>
 
 ## Aufbau
 
@@ -44,7 +44,7 @@ Nach Splash, Prolog und Boot-Sequenz führt ein kuratierter Rundgang durch:
 
 ## Betrieb
 
-Online unter **[jonathanharth.github.io/traumfaenger](https://jonathanharth.github.io/traumfaenger/)**
+Online unter <strong><a href="https://jonathanharth.github.io/traumfaenger/" target="_blank" rel="noopener">jonathanharth.github.io/traumfaenger</a></strong>
 ausprobieren oder die Datei einfach in Chromium/Chrome öffnen — der Splash-Screen ist zugleich
 das Audio-Freischalt-Gate. Für `ORACLE.EXE` kann in der HTML-Datei ein
 Anthropic-API-Key eingetragen werden (`API_KEY`, Platzhalter
